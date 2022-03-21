@@ -1,9 +1,9 @@
 Welcome to the Project2AddressBookApplication wiki!
 
 Team:
-Andrian Anderson 
-Priyanka Gopal 
-Andrea Labra 
+Andrian Anderson, 
+Priyanka Gopal, 
+Andrea Labra, 
 Arshdeep Singh 
 
 Description give a detailed description of how your system works including:
