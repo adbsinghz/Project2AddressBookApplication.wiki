@@ -12,7 +12,9 @@ State of System: Our system performs a GUI interface that reads from a database 
 
 List of Classes: For this project, we have an AddressEntry Application that has been made TreeMap and Treeset data structure. Reason for selecting those as a data structure is that they are perfect for the requirements. Both Trees have a nature of sorting and setTree helps in avoiding duplicating which is also a requirement. For operations like add, remove, finding, the time complexity is O(log n where n is a number of elements present in TreeMap. TreeMap always keeps the elements in a sorted(increasing) order.
 
-Scrum Board: show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
+Scrum Board: (We used Notion to keep track of our work) 
+
+<img width="1244" alt="Screen Shot 2022-03-21 at 11 48 58 PM" src="https://user-images.githubusercontent.com/65309888/159423995-10471d06-5c3b-451e-bb11-f576f59d26c1.png">
 
 Code Documentation Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
 
