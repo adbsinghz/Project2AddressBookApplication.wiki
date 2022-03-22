@@ -8,9 +8,10 @@ Arshdeep Singh
 
 Description give a detailed description of how your system works including:
 
-State of System: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
+State of System: Our system performs a GUI interface that reads from a database table called ADDRESSENTRYTABLE. The functionality is working perfectly we have "Display", which displays the Address Entries. Second, we have another functionality "New" which added and update new entries to the data table. The last functionality is "Remove" which removes and updates the data table.
 
-List of Classes: with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
+List of Classes: For this project, we have an AddressEntry Application that has been made TreeMap and Treeset data structure. Reason for selecting those as a data structure is that they are perfect for the requirements. Both Trees have a nature of sorting and setTree helps in avoiding duplicating which is also a requirement. For operations like add, remove, finding, the time complexity is O(log n where n is a number of elements present in TreeMap. TreeMap always keeps the elements in a sorted(increasing) order.
+
 Scrum Board: show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
 
 Code Documentation Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
