@@ -18,7 +18,12 @@ Code Documentation Posting of JavaDoc code to your server account. Turn in URL t
 
 Design contains the following
 IInterface Design: Show the mockups you created BEFORE you coded anything AND show the actual Interface in a screenshot. If there are any differences discuss why this is the case below the images
-Code Design: UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project
+
+Code Design:
+
+UML Class Hierarchy Diagram: 
+<img width="695" alt="Screen Shot 2022-03-21 at 11 41 20 PM" src="https://user-images.githubusercontent.com/65309888/159422884-4a676f70-14e7-4caa-83c2-fdcd20e46072.png">
+
 
 Working: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 Work Instance 1: Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.
