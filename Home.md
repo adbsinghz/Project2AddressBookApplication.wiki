@@ -20,7 +20,10 @@ Code Documentation Posting of JavaDoc code to your server account. Turn in URL t
 JavaDoc - file:///Users/andrealabraorozco/IdeaProjects/Project222AddressBookApplication/index.html 
 
 Design contains the following
-IInterface Design: Show the mockups you created BEFORE you coded anything AND show the actual Interface in a screenshot. If there are any differences discuss why this is the case below the images
+Interface Design: Show the mockups you created BEFORE you coded anything AND show the actual Interface in a screenshot. If there are any differences discuss why this is the case below the images
+[Cs401-p2.pdf](https://github.com/adbsinghz/Project2AddressBookApplication/files/8326229/Cs401-p2.pdf)
+
+
 
 Code Design:
 
