@@ -29,14 +29,22 @@ UML Class Hierarchy Diagram:
 
 
 Working: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
-Work Instance 1: Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.
+Work Instance 1: Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database tab
+<img width="1433" alt="Screen Shot 2022-03-22 at 12 33 46 AM" src="https://user-images.githubusercontent.com/65309888/159432519-5df08bfe-20a0-4fc7-af1e-d24fbb0e68c1.png">
+le and output shown in GUI of program here.
+
+
 
 Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
 Show result in ADDRESSENTRYTABLE database table.
 Place screenshots of UPDATED (has a new entry) database table AND output shown in GUI of program here.
+<img width="1440" alt="Screen Shot 2022-03-22 at 12 36 25 AM" src="https://user-images.githubusercontent.com/65309888/159432456-a7dde96d-1919-4e01-bf84-9de47aedc20d.png">
+
 
 Work Intsance 3: immediately folllowing D.2 do a removal of a entry followed by a listing 
 Place screenshots of UPDATED (has removed an entry) ADDRESSENTRYTABLE database table AND output shown in GUI of program here.
+<img width="1440" alt="Screen Shot 2022-03-22 at 12 37 28 AM" src="https://user-images.githubusercontent.com/65309888/159432593-2390ce5b-9ccb-47ea-a190-5c67238bf388.png">
+
 
 Work Instance 4: immediately followin D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
 Place screenshots of each find here. 
