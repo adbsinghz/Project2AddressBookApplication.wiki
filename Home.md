@@ -17,7 +17,7 @@ Scrum Board: (We used Notion to keep track of our work)
 <img width="1244" alt="Screen Shot 2022-03-21 at 11 48 58 PM" src="https://user-images.githubusercontent.com/65309888/159423995-10471d06-5c3b-451e-bb11-f576f59d26c1.png">
 
 Code Documentation Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
-JavaDoc - file:///Users/andrealabraorozco/IdeaProjects/Project222AddressBookApplication/index.html 
+JavaDoc -  https://andrealabra.github.io/Project2AddressBookApplication/ 
 
 Design contains the following
 Interface Design: Show the mockups you created BEFORE you coded anything AND show the actual Interface in a screenshot. If there are any differences discuss why this is the case below the images
