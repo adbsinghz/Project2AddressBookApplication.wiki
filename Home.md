@@ -34,6 +34,9 @@ UML Class Hierarchy Diagram:
 Working: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 
 Work Instance 1: Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.
+DataGrip Screenshot - 
+<img width="1440" alt="Screen Shot 2022-04-14 at 12 01 52 PM" src="https://user-images.githubusercontent.com/65309888/163458850-784d8659-d8fb-4a31-a9bc-ea15292bca3c.png">
+<img width="610" alt="Screen Shot 2022-04-14 at 11 58 27 AM" src="https://user-images.githubusercontent.com/65309888/163458963-f02dcdfa-d8c8-41f9-9716-f3e8f96078cb.png">
 
 
 Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
